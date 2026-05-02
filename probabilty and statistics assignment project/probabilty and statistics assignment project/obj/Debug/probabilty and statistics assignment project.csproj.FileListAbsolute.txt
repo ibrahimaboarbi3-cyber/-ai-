@@ -1,0 +1,7 @@
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\bin\Debug\probabilty and statistics assignment project.exe.config
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\bin\Debug\probabilty and statistics assignment project.exe
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\bin\Debug\probabilty and statistics assignment project.pdb
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\obj\Debug\probabilty and statistics assignment project.csproj.AssemblyReference.cache
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\obj\Debug\probabilty and statistics assignment project.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\obj\Debug\probabilty and statistics assignment project.exe
+C:\Users\Mohamed Ibrahim\source\repos\probabilty and statistics assignment project\probabilty and statistics assignment project\obj\Debug\probabilty and statistics assignment project.pdb
